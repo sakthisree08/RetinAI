@@ -1,0 +1,6 @@
+colored_images/
+train.csv
+*.h5
+*.keras
+__pycache__/
+.ipynb_checkpoints/
